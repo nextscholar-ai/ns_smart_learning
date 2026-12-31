@@ -1,2 +1,2 @@
 # ns_smart_learning
-Website for Next Scholar
+Website for Next Scholar.
